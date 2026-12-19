@@ -1,6 +1,6 @@
 # ZynAyush
 
-**Minecraft server plugins · Fabric mods · Resource packs**
+**Minecraft plugins · Server-side mods · Resource packs**
 
 ## Server projects
 
