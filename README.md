@@ -1,16 +1,13 @@
-## Hi there 👋
+# ZynAyush
 
-<!--
-**ZynAyush/ZynAyush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Minecraft plugins, mods, and resource packs.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Carpet Fake Players](https://github.com/ZynAyush/carpet-fake-players) — Paper and Purpur plugin.
+- [Zyn's Better Teams](https://github.com/ZynAyush/zyns-better-teams) — Fabric mod.
+- [ZeroXFog](https://github.com/ZynAyush/ZeroXFog) — Minecraft resource pack.
+- [Smooth Fonts 32x](https://github.com/ZynAyush/Smooth-Fonts-32x) — Minecraft resource pack.
+- [Netherite Stones & Ores](https://github.com/ZynAyush/Netherite-Stones-Ores) — Minecraft resource pack.
+
+[All repositories](https://github.com/ZynAyush?tab=repositories)
