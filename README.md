@@ -6,7 +6,7 @@
 
 **Minecraft plugins · Server-side mods · Resource packs**
 
-I build Minecraft projects focused on useful server features, custom gameplay, and visual improvements.
+I build Minecraft mods and plugins when I need them — usually to solve a problem, add a feature, or make an idea work in-game.
 
 </div>
 
