@@ -31,6 +31,14 @@ I build Minecraft mods and plugins when I need them — usually to solve a probl
 
 ---
 
+## Contribution calendar
+
+<div align="center">
+
+<img width="100%" src="https://github.com/ZynAyush/ZynAyush/blob/main/metrics.plugin.isocalendar.svg" alt="Isometric GitHub contribution calendar with contribution streak and daily commit statistics">
+
+</div>
+
 ## GitHub activity
 
 <div align="center">
