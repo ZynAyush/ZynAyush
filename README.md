@@ -4,7 +4,7 @@
 
 # ZynAyush
 
-**Minecraft plugins · Server-side mods · Resource packs**
+**Minecraft plugins | Server-side mods | Resource packs**
 
 <img src="https://komarev.com/ghpvc/?username=ZynAyush&label=Profile%20views&color=00cd00&style=flat" alt="Profile views">
 
