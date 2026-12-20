@@ -31,13 +31,18 @@ I build Minecraft mods and plugins when I need them — usually to solve a probl
 
 ---
 
-## GitHub stats
+## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ZynAyush&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub stats">
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZynAyush&theme=github_dark" alt="GitHub contribution summary">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZynAyush&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ZynAyush&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZynAyush&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages">
+
+<img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=ZynAyush&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ZynAyush&theme=github-compact&hide_border=true&area=true" alt="GitHub activity graph">
 
 </div>
 
