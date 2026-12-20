@@ -50,7 +50,7 @@ I build Minecraft mods and plugins when I need them — usually to solve a probl
 
 <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=ZynAyush&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ZynAyush&theme=github-compact&hide_border=true&area=true" alt="GitHub activity graph">
+<img width="100%" src="https://github.com/ZynAyush/ZynAyush/blob/main/metrics.plugin.isocalendar.svg" alt="GitHub contribution activity">
 
 </div>
 
