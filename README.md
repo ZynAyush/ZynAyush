@@ -6,6 +6,8 @@
 
 **Minecraft plugins · Server-side mods · Resource packs**
 
+<img src="https://komarev.com/ghpvc/?username=ZynAyush&label=Profile%20views&color=00cd00&style=flat" alt="Profile views">
+
 I build Minecraft mods and plugins when I need them — usually to solve a problem, add a feature, or make an idea work in-game.
 
 </div>
