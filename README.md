@@ -26,10 +26,10 @@ A Paper / Purpur plugin for creating and managing server-side fake players. Buil
 - Designed for Paper and Purpur server environments.
 - Project documentation, changelog, and feature information are available on the website.
 
-**[Website & documentation](https://zynayush.github.io/carpetfakeplayer/)** · **[Source code](https://github.com/ZynAyush/carpetfakeplayers)** · **[Modrinth](https://modrinth.com/plugin/carpetfakeplayers)**
+**[Website & documentation](https://zynayush.github.io/carpetfakeplayer/)** · **[Source code](https://github.com/ZynAyush/CarpetFakePlayerss)** · **[Modrinth](https://modrinth.com/plugin/carpetlikefakeplayerss)**
 
-[![Modrinth downloads](https://img.shields.io/modrinth/dt/carpetfakeplayers?logo=modrinth&label=Modrinth&color=1bd96a)](https://modrinth.com/plugin/carpetfakeplayers)
-[![Release](https://img.shields.io/badge/release-v1.1.0-0e8a7d)](https://github.com/ZynAyush/carpetfakeplayer/releases)
+[![Modrinth downloads](https://img.shields.io/modrinth/dt/carpetlikefakeplayerss?logo=modrinth&label=Modrinth&color=1bd96a)](https://modrinth.com/plugin/carpetlikefakeplayerss)
+[![Release](https://img.shields.io/badge/release-v1.1.0-0e8a7d)](https://github.com/ZynAyush/CarpetFakePlayers/releases)
 [![License](https://img.shields.io/badge/license-ARR-red)](https://github.com/ZynAyush/CarpetFakePlayers/blob/main/LICENSE.txt)
 
 ---
