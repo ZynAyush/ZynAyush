@@ -8,7 +8,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=ZynAyush&label=Profile%20views&color=0e8a7d&style=flat" alt="Profile views">
 
-I build Minecraft projects focused on practical server features, gameplay improvements, and clean player experiences.
+I build Minecraft mods and plugins when I need them.
 
 [GitHub](https://github.com/ZynAyush) · [Modrinth](https://modrinth.com/user/ZynAyush) · [Carpet Fake Players website](https://zynayush.github.io/carpetfakeplayer/)
 
