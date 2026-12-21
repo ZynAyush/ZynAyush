@@ -10,7 +10,7 @@
 
 I build Minecraft mods and plugins when I need them.
 
-[GitHub](https://github.com/ZynAyush) · [Modrinth](https://modrinth.com/user/ZynAyush) · [Carpet Fake Players website](https://zynayush.github.io/carpetfakeplayer/)
+[GitHub](https://github.com/ZynAyush) · [Modrinth](https://modrinth.com/user/ZynAyush) · [Carpet Fake Players website](https://zynayush.github.io/carpetfakeplayers/)
 
 </div>
 
