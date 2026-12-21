@@ -34,19 +34,33 @@ A Paper / Purpur plugin for creating and managing server-side fake players. Buil
 
 ## Other projects
 
+<div align="center">
+
 ### Plugins & mods
 
-| Project | Description | Links |
-|---|---|---|
-| **Zyn's Better Teams** | Fabric mod for persistent teams, invitations, team chat, and member management. | [Source](https://github.com/ZynAyush/zyns-better-teams) |
+<table align="center">
+<thead>
+<tr><th>Project</th><th>Description</th><th>Links</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Zyn's Better Teams</strong></td><td>Fabric mod for persistent teams, invitations, team chat, and member management.</td><td><a href="https://github.com/ZynAyush/zyns-better-teams">Source</a></td></tr>
+</tbody>
+</table>
 
 ### Resource packs
 
-| Project | Description | Modrinth |
-|---|---|---|
-| **ZeroXFog** | Reduces fog in the Nether, End, and caves while retaining the vanilla look. | [![Downloads](https://img.shields.io/modrinth/dt/zeroxfog?logo=modrinth&label=downloads&color=1bd96a)](https://modrinth.com/resourcepack/zeroxfog) |
-| **Smooth Fonts 32x** | A 32x font replacement for Minecraft menus and chat. | [![Downloads](https://img.shields.io/modrinth/dt/smooth-fonts-32x?logo=modrinth&label=downloads&color=1bd96a)](https://modrinth.com/resourcepack/smooth-fonts-32x) |
-| **Netherite Stones & Ores** | Replaces supported stone and ore textures with Netherite Block textures. | [![Downloads](https://img.shields.io/modrinth/dt/netherite-stones-ores?logo=modrinth&label=downloads&color=1bd96a)](https://modrinth.com/resourcepack/netherite-stones-ores) |
+<table align="center">
+<thead>
+<tr><th>Project</th><th>Description</th><th>Modrinth</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>ZeroXFog</strong></td><td>Reduces fog in the Nether, End, and caves while retaining the vanilla look.</td><td><a href="https://modrinth.com/resourcepack/zeroxfog"><img src="https://img.shields.io/modrinth/dt/zeroxfog?logo=modrinth&label=downloads&color=1bd96a" alt="ZeroXFog downloads"></a></td></tr>
+<tr><td><strong>Smooth Fonts 32x</strong></td><td>A 32x font replacement for Minecraft menus and chat.</td><td><a href="https://modrinth.com/resourcepack/smooth-fonts-32x"><img src="https://img.shields.io/modrinth/dt/smooth-fonts-32x?logo=modrinth&label=downloads&color=1bd96a" alt="Smooth Fonts 32x downloads"></a></td></tr>
+<tr><td><strong>Netherite Stones &amp; Ores</strong></td><td>Replaces supported stone and ore textures with Netherite Block textures.</td><td><a href="https://modrinth.com/resourcepack/netherite-stones-ores"><img src="https://img.shields.io/modrinth/dt/netherite-stones-ores?logo=modrinth&label=downloads&color=1bd96a" alt="Netherite Stones & Ores downloads"></a></td></tr>
+</tbody>
+</table>
+
+</div>
 
 ---
 
