@@ -29,7 +29,7 @@ A Paper / Purpur plugin for creating and managing server-side fake players. Buil
 **[Website & documentation](https://zynayush.github.io/carpetfakeplayer/)** · **[Source code](https://github.com/ZynAyush/carpetfakeplayer)** · **[Modrinth](https://modrinth.com/plugin/carpetfakeplayer)**
 
 [![Modrinth downloads](https://img.shields.io/modrinth/dt/carpetfakeplayer?logo=modrinth&label=Modrinth&color=1bd96a)](https://modrinth.com/plugin/carpetfakeplayer)
-[![Latest build](https://img.shields.io/badge/Latest%20build-Modrinth%20builds-1bd96a)](https://github.com/ZynAyush/carpetfakeplayer/releases)
+[![Latest build](https://img.shields.io/badge/Latest%20build-December%202026-1bd96a)](https://github.com/ZynAyush/carpetfakeplayer/releases)
 [![License](https://img.shields.io/github/license/ZynAyush/carpetfakeplayer)](https://github.com/ZynAyush/carpetfakeplayer/blob/main/LICENSE)
 
 ---
