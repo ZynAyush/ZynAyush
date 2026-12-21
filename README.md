@@ -28,6 +28,8 @@ A Paper / Purpur plugin for creating and managing server-side fake players. Buil
 
 **[Website & documentation](https://zynayush.github.io/carpetfakeplayer/)** · **[Source code](https://github.com/ZynAyush/carpetfakeplayer)** · **[Modrinth](https://modrinth.com/plugin/carpetfakeplayer)**
 
+[![Modrinth downloads](https://img.shields.io/modrinth/dt/carpetfakeplayer?logo=modrinth&label=Modrinth&color=1bd96a)](https://modrinth.com/plugin/carpetfakeplayer)
+
 ---
 
 ## Other projects
@@ -42,9 +44,9 @@ A Paper / Purpur plugin for creating and managing server-side fake players. Buil
 
 | Project | Description | Modrinth |
 |---|---|---|
-| **ZeroXFog** | Reduces fog in the Nether, End, and caves while retaining the vanilla look. | [Download](https://modrinth.com/resourcepack/zeroxfog) |
-| **Smooth Fonts 32x** | A 32x font replacement for Minecraft menus and chat. | [Download](https://modrinth.com/resourcepack/smooth-fonts-32x) |
-| **Netherite Stones & Ores** | Replaces supported stone and ore textures with Netherite Block textures. | [Download](https://modrinth.com/resourcepack/netherite-stones-ores) |
+| **ZeroXFog** | Reduces fog in the Nether, End, and caves while retaining the vanilla look. | [![Downloads](https://img.shields.io/modrinth/dt/zeroxfog?logo=modrinth&label=downloads&color=1bd96a)](https://modrinth.com/resourcepack/zeroxfog) |
+| **Smooth Fonts 32x** | A 32x font replacement for Minecraft menus and chat. | [![Downloads](https://img.shields.io/modrinth/dt/smooth-fonts-32x?logo=modrinth&label=downloads&color=1bd96a)](https://modrinth.com/resourcepack/smooth-fonts-32x) |
+| **Netherite Stones & Ores** | Replaces supported stone and ore textures with Netherite Block textures. | [![Downloads](https://img.shields.io/modrinth/dt/netherite-stones-ores?logo=modrinth&label=downloads&color=1bd96a)](https://modrinth.com/resourcepack/netherite-stones-ores) |
 
 ---
 
