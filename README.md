@@ -4,7 +4,7 @@
 
 # ZynAyush
 
-**Minecraft plugin devlarper | Server-side modding | Resource packs**
+**Devlarper | Server-side modding | Resource packs | Web Addons**
 
 <img src="https://komarev.com/ghpvc/?username=ZynAyush&label=Profile%20views&color=0e8a7d&style=flat" alt="Profile views">
 
