@@ -32,6 +32,12 @@ A Paper / Purpur plugin for creating and managing server-side fake players. Buil
 [![Release](https://img.shields.io/badge/release-v1.1.0-0e8a7d)](https://github.com/ZynAyush/CarpetFakePlayers/releases)
 [![License](https://img.shields.io/badge/license-MIT-yellow)](https://github.com/ZynAyush/CarpetFakePlayers/blob/main/LICENSE.txt)
 
+### XmasTheme
+
+A lightweight, dependency-free JavaScript and CSS library that adds Christmas effects to websites, including snowfall, glowing garlands, swinging ornaments, and icicles.
+
+**[Live demo](https://zynayush.github.io/XmasTheme/)** · **[Source code](https://github.com/ZynAyush/XmasTheme)**
+
 ---
 
 ## Other projects
