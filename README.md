@@ -8,7 +8,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=ZynAyush&label=Profile%20views&color=0e8a7d&style=flat" alt="Profile views">
 
-I build Minecraft mods and plugins when I need them.
+I build projects when I need them, like I needed these(current projects) for myself and didn't find on internet that was on my mind so I did what I supposed to.
 
 [GitHub](https://github.com/ZynAyush) · [Modrinth](https://modrinth.com/user/ZynAyush) · [Carpet Fake Players website](https://zynayush.github.io/carpetfakeplayers/)
 
